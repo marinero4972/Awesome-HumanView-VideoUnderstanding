@@ -120,7 +120,7 @@ Precise spatio-temporal grounding: time representation, long-video efficiency, s
 | 2026 | CVPR 2026 | OmniVTG | [OmniVTG: A Large-Scale Dataset and Training Paradigm for Open-World Video Temporal Grounding](https://arxiv.org/abs/2604.25276) | [Code](https://github.com/oceanflowlab/OmniVTG) |
 | 2026 | NeurIPS 2026 | EvoGround | [EvoGround: Self-Evolving Video Agents for Video Temporal Grounding](https://arxiv.org/abs/2605.13803) | [Code](https://github.com/minjoong507/EvoGround) |
 | 2026 | arXiv | TimeLens2 | [TimeLens2: Generalist Video Temporal Grounding with Multimodal LLMs](https://arxiv.org/abs/2607.17423) | [Code](https://github.com/MCG-NJU/TimeLens2) |
-| 2026 | arXiv | ID-VTG | [ID-VTG: Image-Disambiguated Video Temporal Grounding](https://arxiv.org/abs/2608.20127) | [Code](https://github.com/oceanflowlab/ID-VTG) |
+| 2026 | ACM MM 2026 | ID-VTG | [ID-VTG: Image-Disambiguated Video Temporal Grounding](https://arxiv.org/abs/2608.20127) | [Code](https://github.com/oceanflowlab/ID-VTG) |
 | 2026 | arXiv | — | [Grounding with Confidence: Controllable Generative Video Temporal Grounding](https://arxiv.org/abs/2609.39883) | [Code](https://github.com/Alibaba-VELLDEPTH/Grounding-with-Confidence) |
 | 2026 | arXiv | VideoEvolve | [VideoEvolve: Evolving Agent Harnesses for Video Temporal Grounding](https://arxiv.org/abs/2610.01766) | [Code](https://github.com/bingjunluo/VideoEvolve) |
 
@@ -150,6 +150,8 @@ Precise spatio-temporal grounding: time representation, long-video efficiency, s
 | 2026 | ECCV 2026 | DART | [DART: Difficulty-Adaptive Routing for Zero-Shot Video Temporal Grounding](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/4177.pdf) | [Project](https://dart-vtg.github.io/) |
 | 2026 | ECCV 2026 | ART-STVG | [Towards Long-Form Spatio-Temporal Video Grounding](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/5376.pdf) | [Project](https://github.com/VAIL-Fan/ART-STVG) |
 | 2026 | ECCV 2026 | HRVTG | [Test-time Counterfactual Calibration for Hallucination-Resistant Temporal Grounding](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/2034.pdf) | [Code](https://github.com/CVL-hub/HRVTG) |
+| 2026 | arXiv | LOMOST | [Towards Generalized Spatio-Temporal Grounding in Long Videos: The LV-MOSTG-9K Benchmark and the LOMOST Model](https://arxiv.org/abs/2611.40873) | [Code](https://github.com/chenhe-hehe/LOMOST) |
+| 2026 | arXiv | CITE | [CITE: Complementary and Irreplaceable Temporal Evidence for Keyframe Selection](https://arxiv.org/abs/2611.40440) | [Code](https://github.com/HamadYA/CITE) |
 
 ### 1.2 Comprehensive Watching
 
@@ -215,6 +217,8 @@ Whole-video, dense, and region-level captioning over visual-token sequences. Inc
 | 2026 | NeurIPS 2026 | PercepCap | [PercepCap: Video Captioner with Structured Spatio-Temporal Perception](https://openreview.net/forum?id=kU5dBalt2j) | - |
 | 2026 | ECCV 2026 | HAS | [HAS: Highlight-guided Attention Steering for Multimodal LLM Video Summarization](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/14804.pdf) | [Project](https://crcr0.github.io/LatentGauge/has/) |
 | 2026 | ECCV 2026 | VDC-Agent | [VDC-Agent: When Video Detailed Captioners Evolve Themselves via Agentic Self-Reflection](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/663.pdf) | - |
+| 2026 | arXiv | SODA | [Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning](https://arxiv.org/abs/2611.36990) | [Code](https://github.com/Tencent-Hunyuan/SODA) |
+| 2026 | arXiv | MLLM-as-an-Annotator | [MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation](https://arxiv.org/abs/2611.40814) | [Code](https://github.com/kaist-cvml/MLLM_as_an_Annotator) |
 
 ### 1.3 Audio-Visual Watching
 
@@ -286,7 +290,7 @@ Reducing redundancy in long videos: frame-level selection, token-level compressi
 | 2026 | arXiv | — | [Rethinking Visual Token Compression for Video Large Language Models: A Simple Yet Strong Baseline](https://arxiv.org/abs/2609.35394) | [Code](https://github.com/xiaozhang79/SimpleCluster) |
 | 2026 | arXiv | CoVisco | [CoVisco: Codec-Native Vision Encoder with Native Token Compression for Unified Image-Video Understanding](https://arxiv.org/abs/2609.39924) | [Code](https://github.com/ernie-research/CoVisco.git) |
 | 2026 | NeurIPS 2026 | LoHi | [Rethinking Long-Video Efficiency: A Joint Allocation Perspective on Frames, Pixels, and Front-End Latency](https://arxiv.org/abs/2610.04318) | [Code](https://github.com/Ironieser/LongVideo-Eval) |
-| 2026 | arXiv | OmniScope | [OmniScope: Modality-Decoupled Token Compression for Omnimodal Large Language Models](https://arxiv.org/abs/2607.23193) | [Code](https://github.com/MAC-AutoML/OmniScope) |
+| 2026 | ACM MM 2026 | OmniScope | [OmniScope: Modality-Decoupled Token Compression for Omnimodal Large Language Models](https://arxiv.org/abs/2607.23193) | [Code](https://github.com/MAC-AutoML/OmniScope) |
 | 2026 | NeurIPS 2026 | AdaAlloc | [AdaAlloc: Adaptive Visual Token Allocation for Long-Video Question Answering](https://openreview.net/forum?id=3L6GFiwoG6) | [Project](https://vision.cs.utexas.edu/projects/adaalloc/) |
 | 2026 | NeurIPS 2026 | OTFS | [A Principled Optimal Transport Framework for Frame Selection in Long Video Understanding](https://openreview.net/forum?id=4XADBFGyMq) | [Code](https://github.com/barry664/OTFS) |
 | 2026 | NeurIPS 2026 | AVOC | [AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression](https://openreview.net/forum?id=FW6UJyDapH) | [Code](https://github.com/YJCX330/AVOC) |
@@ -298,6 +302,9 @@ Reducing redundancy in long videos: frame-level selection, token-level compressi
 | 2026 | ECCV 2026 | S3-Prune | [S3-Prune: Stability-Aware Token Budgeting for Long-Form Video-Language Models](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9101.pdf) | - |
 | 2026 | ECCV 2026 | ReQuest | [ReQuest: Rethinking-based Question-Aware Frame Selection for Long-Form Video QA](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/6946.pdf) | [Project](https://geppa.github.io/ReQuest) |
 | 2026 | ECCV 2026 | — | [Perceptual Projection Pruning: Diversity-Aware Video Token Pruning for Multimodal Large Language Models](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/13296.pdf) | - |
+| 2026 | arXiv | COMPACT | [Beyond Heuristics: Learning to Compress Visual Tokens for Video Large Language Models](https://arxiv.org/abs/2611.36139) | [Code](https://github.com/xiaozhang79/COMPACT) |
+| 2026 | arXiv | — | [Preserving Short Visual Events for Video Question Answering Under Byte and Token Budgets](https://arxiv.org/abs/2611.38895) | [Code](https://github.com/amazon-science/FrameSelect) |
+| 2026 | arXiv | SERA | [SERA: Coupling Representative Selection and Budget Allocation for Video Token Compression](https://arxiv.org/abs/2612.01812) | [Project](https://yjchen3250.github.io/SERA-Page/) |
 
 ---
 
@@ -329,6 +336,8 @@ LLMs/VLMs autonomously invoke memory tools through multi-round reasoning to cons
 | 2026 | NeurIPS 2026 | LVGraph | [Beyond Flat Frames: Hierarchical Graph Reasoning for Long Video Understanding](https://openreview.net/forum?id=PAnF6jCPcT) | - |
 | 2026 | NeurIPS 2026 | CAM | [CAM: Question Answering on Entity-Centric Videos with Continuous Extraction and Adaptive Querying](https://openreview.net/forum?id=hPMIoGy7je) | - |
 | 2026 | NeurIPS 2026 | MEMEVO | [MEMEVO: A Memory-Evolved Video Agent for Long Video Understanding](https://openreview.net/forum?id=1666VmXNqJ) | - |
+| 2026 | arXiv | PMM | [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408) | [Project](https://shadow-weave.github.io/PMM/) |
+| 2026 | arXiv | VideoNPC | [VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding](https://arxiv.org/abs/2611.35465) | [Project](https://wywywang.github.io/VideoNPC-demo/) |
 
 ### 2.2 Offline Memory — Non-Agent
 
@@ -366,7 +375,7 @@ Processing unbounded streams within fixed memory budgets via causal compression,
 | 2024 | NeurIPS 2024 | VideoStreaming | [Streaming Long Video Understanding with Large Language Models](https://arxiv.org/abs/2405.16009) | - |
 | 2024 | arXiv | Flash-VStream | [Flash-VStream: Memory-Based Real-Time Understanding for Long Video Streams](https://arxiv.org/abs/2406.08085) | [Code](https://github.com/IVGSZ/Flash-VStream) |
 | 2025 | ICLR 2025 | StreamChat | [Streaming Video Understanding and Multi-round Interaction with Memory-enhanced Knowledge](https://arxiv.org/abs/2501.13468) | [Code](https://github.com/hmxiong/StreamChat) |
-| 2025 | arXiv | LiveVLM | [LiveVLM: Efficient Online Video Understanding via Streaming-Oriented KV Cache and Retrieval](https://arxiv.org/abs/2505.15269) | - |
+| 2026 | DAC 2026 | LiveVLM | [LiveVLM: Efficient Online Video Understanding via Streaming-Oriented KV Cache and Retrieval](https://arxiv.org/abs/2505.15269) | [Code](https://github.com/sjtu-zhao-lab/LiveVLM) |
 | 2025 | arXiv | QuickVideo | [QuickVideo: Real-Time Long Video Understanding with System Algorithm Co-Design](https://arxiv.org/abs/2505.16175) | [Code](https://github.com/TIGER-AI-Lab/QuickVideo) |
 | 2025 | NeurIPS 2025 | StreamBridge | [StreamBridge: Turning Your Offline Video Large Language Model into a Proactive Streaming Assistant](https://arxiv.org/abs/2505.05467) | [Code](https://github.com/apple-aiml-research/ml-streambridge) |
 | 2025 | NeurIPS 2025 | ReKV | [Recurrent Attention-based Token Selection for Efficient Streaming Video-LLMs](https://arxiv.org/abs/2510.17364) | [Code](https://github.com/Becomebright/ReKV) |
@@ -393,7 +402,7 @@ Processing unbounded streams within fixed memory budgets via causal compression,
 | 2026 | ICML 2026 | ProtoKV | [ProtoKV: Streaming Video Understanding under Delayed Query with Summary-State Memory](https://arxiv.org/abs/2606.26762) | - |
 | 2026 | ECCV 2026 | Stream3D-VLM | [Stream3D-VLM: Online 3D Spatial Understanding with Incremental Geometry Priors](https://arxiv.org/abs/2606.06891) | [Code](https://github.com/hanxunyu/Stream3D-VLM) |
 | 2026 | ECCV 2026 | — | [Forget, Anticipate and Adapt: Test Time Training for Long Videos](https://arxiv.org/abs/2606.26515) | - |
-| 2026 | arXiv | Light-Omni | [Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory](https://arxiv.org/abs/2607.05511) | [Code](https://github.com/Clare-Nie/Light-Omni) |
+| 2026 | TMM | Light-Omni | [Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory](https://arxiv.org/abs/2607.05511) | [Code](https://github.com/Clare-Nie/Light-Omni) |
 | 2026 | arXiv | FOLIO | [FOLIO: Focused Semantic Memory for Streaming Video Understanding](https://arxiv.org/abs/2607.13298) | - |
 | 2026 | arXiv | StreamTTT | [StreamTTT: Reconciling Real-Time Perception and Long-Term Memory in Streaming VLMs](https://arxiv.org/abs/2608.13416) | [Code](https://github.com/zeyun-zhong/StreamTTT) |
 | 2026 | arXiv | StreamOPD | [StreamOPD: A Post-Training Recipe with Spatio-Temporal Cue Gating for Streaming Video Understanding](https://arxiv.org/abs/2608.16320) | [Code](https://github.com/UniX-AI-Lab/StreamOPD) |
@@ -416,6 +425,11 @@ Processing unbounded streams within fixed memory budgets via causal compression,
 | 2026 | ECCV 2026 | Em-Garde | [Em-Garde: A Propose-Match Framework for Proactive Streaming Video Understanding](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1609.pdf) | [Code](https://github.com/air-embodied-brain/Em-Garde) |
 | 2026 | ECCV 2026 | EventMemAgent | [EventMemAgent: Hierarchical Event-Centric Memory for Online Video Understanding with Adaptive Tool Use](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/11561.pdf) | [Code](https://github.com/lingcco/EventMemAgent) |
 | 2026 | ECCV 2026 | H2SVC | [H2SVC: Head-aware Heterogeneous Streaming Video Cache for Online Video Understanding](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/9502.pdf) | - |
+| 2026 | arXiv | Memryoshka | [Memryoshka: Adaptive-Fidelity Video Memory for Streaming VLMs](https://arxiv.org/abs/2611.35456) | [Project](https://armenjeddi.github.io/memryoshka/) |
+| 2026 | arXiv | TEC | [From Overhead to Memory: Consolidating Visual Evidence into Timestamps for Temporal-Aware Token Compression in Streaming Video LLMs](https://arxiv.org/abs/2611.41777) | [Code](https://github.com/JiaqiLi404/TEC) |
+| 2026 | arXiv | ReSQue | [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](https://arxiv.org/abs/2611.41446) | [Project](https://resque-streaming-kv.github.io/) |
+| 2026 | arXiv | LiveCue | [LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant](https://arxiv.org/abs/2611.40933) | [Project](https://mcg-nju.github.io/LiveCue/) |
+| 2026 | arXiv | StreamLoG | [Revisiting Compact Streaming Video Memory: Preserving Both Past and Present](https://arxiv.org/abs/2611.38573) | [Project](https://aim-skku.github.io/StreamLoG/) |
 ---
 
 ## 3. Reason — How to Reason?
@@ -532,6 +546,9 @@ Models that interleave reasoning with explicit visual grounding and re-inspectio
 | 2026 | EMNLP 2026 Findings | Video-DeepResearch | [Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent](https://arxiv.org/abs/2608.03979) | [Code](https://github.com/Osilly/Vision-DeepResearch/tree/main/Video-DeepResearch) |
 | 2026 | arXiv | AdaVDR | [AdaVDR: Adaptive Tool Use and Reflection for Video Deep Research](https://arxiv.org/abs/2608.25559) | [Project](https://github.com/Accio-Lab/AdaVDR) |
 | 2026 | arXiv | Tempo-Zero | [Tempo-Zero: Recursive Self-Play in Executable Worlds for Video Reasoning](https://arxiv.org/abs/2610.32433) | [Project](https://alchemist-jo.github.io/tempo-zero/) |
+| 2026 | arXiv | AuditMap | [AuditMap: Self-Auditing Spatial Video Agents with Persistent Map](https://arxiv.org/abs/2612.00260) | [Code](https://github.com/weixingW/AuditMap) |
+| 2026 | arXiv | ViRA | [ViRA: Agentic Recovery for Robust Video Understanding under Corruption](https://arxiv.org/abs/2611.40115) | [Project](https://bg3495.github.io/vira/) |
+| 2026 | arXiv | VideoCoS | [VideoCoS: When Do Executable World States Help Video Reasoning and Generation?](https://arxiv.org/abs/2611.35375) | [Project](https://videocos.github.io/) |
 
 ### 3.4 Thinking with Videos — Non-Agent
 
@@ -547,6 +564,10 @@ Models that natively emit grounded reasoning traces (timestamps, boxes, captions
 | 2026 | arXiv | — | [Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning](https://arxiv.org/abs/2608.15869) | [Project](https://zgzxy001.github.io/blog/internalized-visual-thinking.html) |
 | 2026 | arXiv | 4DThinker | [4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding](https://arxiv.org/abs/2605.05997) | [Code](https://github.com/zhangquanchen/4DThinker) |
 | 2026 | ECCV 2026 | VoxAnchor | [VoxAnchor: Explicit Voxel-Semantic Grounding for Spatial Understanding in Videos](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7697.pdf) | [Code](https://github.com/Embrace-Arch/VoxAnchor) |
+| 2026 | arXiv | VLoop | [Thinking Deeper, Not Longer: Adaptive Looped Latent Reasoning for Video](https://arxiv.org/abs/2611.40542) | [Project](https://vision.cs.utexas.edu/projects/vloop/) |
+| 2026 | arXiv | RECAST | [RECAST: Training-Based Recursive Self-Improvement in VideoLLM](https://arxiv.org/abs/2611.40290) | [Project](https://whiteventral.github.io/RECAST/) |
+| 2026 | arXiv | VideoVera | [VideoVera: Verifiable Process Reward for Video Reasoning](https://arxiv.org/abs/2611.39100) | [Project](https://yiling-ma.github.io/VideoVera-website/) |
+| 2026 | arXiv | Temporal Judge | [From Knowing to Judging Temporal Relations in Video LLM-as-a-Judge via Self-Generated Comparisons](https://arxiv.org/abs/2611.41711) | [Code](https://github.com/kaist-cvml/temporal-judge) |
 
 ---
 
@@ -562,13 +583,13 @@ Domain-specific scenarios that stress different combinations of perception, memo
 | 2025 | ACM MM 2025 | DMC³ | [DMC³: Dual-Modal Counterfactual Contrastive Construction for Egocentric Video Question Answering](https://arxiv.org/abs/2510.20285) | - |
 | 2026 | WACV 2026 | ST-Think | [ST-Think: How Multimodal Large Language Models Reason About 4D Worlds from Ego-Centric Videos](https://arxiv.org/abs/2503.12542) | - |
 | 2025 | arXiv | VLN-R1 | [VLN-R1: Vision-Language Navigation via Reinforcement Fine-Tuning](https://arxiv.org/abs/2506.17221) | [Code](https://github.com/Qi-Zhangyang/GPT4Scene-and-VLN-R1) |
-| 2025 | arXiv | Ego-R1 | [Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning](https://arxiv.org/abs/2506.13654) | [Code](https://github.com/egolife-ai/Ego-R1) |
+| 2026 | TPAMI | Ego-R1 | [Ego-R1: Chain-of-Tool-Thought for Ultra-Long Egocentric Video Reasoning](https://arxiv.org/abs/2506.13654) | [Code](https://github.com/egolife-ai/Ego-R1) |
 | 2025 | NeurIPS 2025 | VideoLLM-EyeWO | [Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video](https://arxiv.org/abs/2510.14560) | [Project](https://zhangyl4.github.io/publications/eyes-wide-open/) |
 | 2025 | KDD 2025 | DVBench | [Are Vision LLMs Road-Ready? A Comprehensive Benchmark for Safety-Critical Driving Video Understanding](https://arxiv.org/abs/2504.14526) | [Code](https://github.com/tong-zeng/DVBench) |
 | 2026 | ECCV 2026 | EgoEverything | [EgoEverything: A Benchmark for Human Behavior Inspired Long Context Egocentric Video Understanding in AR Environment](https://arxiv.org/abs/2604.08342) | [Project](https://sai-lab-nyu.github.io/EgoEverything/) |
 | 2026 | COLM 2026 | EgoMemReason | [EgoMemReason: A Memory-Driven Reasoning Benchmark for Long-Horizon Egocentric Video Understanding](https://arxiv.org/abs/2605.09874) | [Project](https://egomemreason.github.io/) |
 | 2026 | arXiv | MA-EgoQA | [MA-EgoQA: Question Answering over Egocentric Videos from Multiple Embodied Agents](https://arxiv.org/abs/2603.09827) | [Code](https://github.com/KangsanKim07/MA-EgoQA) |
-| 2026 | arXiv | EgoCoT-Bench | [EgoCoT-Bench: Benchmarking Grounded and Verifiable Operation-Centric Chain of Thought Reasoning for MLLMs](https://arxiv.org/abs/2605.19559) | [Project](https://dstardust.github.io/EgoCoT/) |
+| 2026 | ACM MM 2026 | EgoCoT-Bench | [EgoCoT-Bench: Benchmarking Grounded and Verifiable Operation-Centric Chain of Thought Reasoning for MLLMs](https://arxiv.org/abs/2605.19559) | [Project](https://dstardust.github.io/EgoCoT/) |
 | 2026 | arXiv | SuperMemory-VQA | [SuperMemory-VQA: An Egocentric Visual Question-Answering Benchmark for Long-Horizon Memory](https://arxiv.org/abs/2606.00825) | [Code](https://github.com/AIoT-MLSys-Lab/supermemory-vqa) |
 | 2026 | ECCV 2026 | EgoSAT | [EgoSAT: A Comprehensive Benchmark of Egocentric Streaming Interaction Understanding](https://arxiv.org/abs/2606.24422) | [Project](https://leiyj23.github.io/EgoSAT/) |
 | 2026 | ECCV 2026 | Vinci2 / EgoMemo | [Vinci2: Providing Proactive Assistance in Continuous Egocentric Videos](https://arxiv.org/abs/2607.11523) | [Code](https://github.com/SitongGong/EgoMemo) |
@@ -577,6 +598,7 @@ Domain-specific scenarios that stress different combinations of perception, memo
 | 2026 | arXiv | EgoCaptioner | [EgoCaptioner: Towards Comprehensive and Fine-Grained Egocentric Video Captioning](https://arxiv.org/abs/2611.26380) | [Project](https://cactusqq.github.io/EgoCaptioner/) |
 | 2026 | EMNLP 2026 | EgoTools | [EgoTools: Towards Tool-Centric Reasoning in Real-World Egocentric Videos](https://arxiv.org/abs/2609.39378) | [Code](https://github.com/Ropedia/EgoTools) |
 | 2026 | ECCV 2026 | EgoVITA | [EgoVITA: Learning to Plan and Verify for Egocentric Video Reasoning](https://arxiv.org/abs/2511.18242) | [Project](https://people-robots.github.io/EgoVITA/) |
+| 2026 | arXiv | RePin | [RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video](https://arxiv.org/abs/2612.01173) | [Project](https://vjwq.github.io/RePin/) |
 
 ### 4.2 Sports Videos
 
@@ -604,7 +626,7 @@ Domain-specific scenarios that stress different combinations of perception, memo
 | 2025 | ICASSP 2025 | DocVideoQA | [DocVideoQA: Towards Comprehensive Understanding of Document-Centric Videos through Question Answering](https://arxiv.org/abs/2503.15887) | - |
 | 2025 | UIST 2025 | NoteIt | [NoteIt: A System Converting Instructional Videos to Interactable Notes Through Multimodal Video Understanding](https://arxiv.org/abs/2508.14395) | [Project](https://zhaorunning.github.io/NoteIt/) |
 | 2025 | ICASSP 2025 | InsTALL | [InsTALL: Context-aware Instructional Task Assistance with Multi-modal Large Language Models](https://arxiv.org/abs/2501.12231) | - |
-| 2026 | arXiv | DenseStep2M | [DenseStep2M: A Scalable, Training-Free Pipeline for Dense Instructional Video Annotation](https://arxiv.org/abs/2604.26565) | [Project](https://huggingface.co/datasets/mingjige/DenseStep2M) |
+| 2026 | ACM MM 2026 | DenseStep2M | [DenseStep2M: A Scalable, Training-Free Pipeline for Dense Instructional Video Annotation](https://arxiv.org/abs/2604.26565) | [Project](https://huggingface.co/datasets/mingjige/DenseStep2M) |
 | 2026 | NeurIPS 2026 | RECIPE | [RECIPE: Procedural Planning via Grounding in Instructional Video](https://openreview.net/forum?id=lpkQB5Oy5S) | [Project](https://farsightlab.github.io/RECIPE/) |
 
 ### 4.4 Medical Videos
@@ -788,6 +810,7 @@ Categorized into six capability dimensions.
 | 2026 | NeurIPS 2026 | MVVBench | [MVVBench: Benchmarking 4D Reasoning in Vision-Language Models](https://arxiv.org/abs/2609.30952) | - |
 | 2026 | NeurIPS 2026 | TGVMME | [Does Inference-Time Reasoning Really Improve Video Understanding?](https://openreview.net/forum?id=GJtLZ5sLOQ) | - |
 | 2026 | ECCV 2026 | EgoExo-Con | [EgoExo-Con: Exploring View-Invariant Video Temporal Understanding](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/352.pdf) | [Project](https://minjoong507.github.io/projects/EgoExo-Con/) |
+| 2026 | arXiv | ReliaNeedle / ReGAP | [When Does Temporal Grounding Help Video Reasoning?](https://arxiv.org/abs/2611.37452) | [Project](https://shuyansy.github.io/TGR-Reliance/) |
 
 #### 5.2.3 Complex Reasoning
 
@@ -806,7 +829,7 @@ Categorized into six capability dimensions.
 | 2026 | arXiv | GRAPE-Bench | [GRAPE-Bench: When Vision Degrades, Does Video Reasoning Hold?](https://arxiv.org/abs/2611.33020) | [Project](https://zhangce01.github.io/grape-bench/) |
 | 2026 | arXiv | VideoGAIA | [VideoGAIA: A Benchmark for General AI Assistants on Agentic Video Understanding](https://arxiv.org/abs/2608.14718) | [Code](https://github.com/zfkarl/VideoGAIA) |
 | 2026 | arXiv | AgentVidBench | [AgentVidBench: A Multi-Hop Video Question Answering Benchmark for Evaluating MLLM Agents](https://arxiv.org/abs/2609.21386) | [Code](https://github.com/krafton-ai/agentvidbench) |
-| 2026 | arXiv | LongVidSearch | [LongVidSearch: An Agentic Benchmark for Multi-hop Evidence Retrieval Planning in Long Videos](https://arxiv.org/abs/2603.14468) | - |
+| 2026 | ACM MM 2026 | LongVidSearch | [LongVidSearch: An Agentic Benchmark for Multi-hop Evidence Retrieval Planning in Long Videos](https://arxiv.org/abs/2603.14468) | [Code](https://github.com/yrywill/LongVidSearch) |
 | 2026 | ECCV 2026 | SVI-Bench | [SVI-Bench: A Dynamic Microworld for Strategic Video Intelligence](https://arxiv.org/abs/2605.31529) | [Code](https://github.com/Texaser/SVI-Bench) |
 | 2026 | ECCV 2026 | ST-Evidence | [Evidence-Backed Video Question Answering](https://arxiv.org/abs/2607.11862) | [Code](https://github.com/SalesforceAIResearch/EVQA) |
 | 2026 | arXiv | BVB | [BVB: Benchmarking Agentic Video Understanding via Programmatic Reconstruction in Blender](https://arxiv.org/abs/2609.15478) | [Code](https://github.com/yunlong10/BVB) |
@@ -815,6 +838,7 @@ Categorized into six capability dimensions.
 | 2026 | NeurIPS 2026 | ViMU | [ViMU: Benchmarking Video Metaphorical Understanding](https://arxiv.org/abs/2605.14607) | [Code](https://github.com/LiQiiiii/Video-Metaphorical-Understanding) |
 | 2026 | NeurIPS 2026 | A³Bench | [A$^3$Bench: A Benchmark for Compositional Reasoning over Aggressive Interactions in Videos](https://openreview.net/forum?id=iWKda5S9fT) | [Code](https://github.com/austincbaker/A3Bench-A-Benchmark-for-Compositional-Reasoning-over-Aggressive-Interactions-in-Videos) |
 | 2026 | ECCV 2026 | PerceptionComp | [PerceptionComp: A Video Benchmark for Complex Perception-Centric Reasoning](https://arxiv.org/abs/2603.26653) | [Code](https://github.com/hrinnnn/PerceptionComp) |
+| 2026 | arXiv | SocialDualis | [A Dual Lens on Human Interaction: Grounding Social Video Reasoning with Dense Gaze Dynamics](https://arxiv.org/abs/2612.01202) | [Project](https://social-reaoning.github.io/socialdualis/) |
 
 #### 5.2.4 Long-Context & Streaming Understanding
 
@@ -846,6 +870,7 @@ Categorized into six capability dimensions.
 | 2026 | arXiv | TRACE | [TRACE: Temporal Audit and Condition-aware Evaluation of Streaming Video Understanding](https://arxiv.org/abs/2609.30670) | [Code](https://github.com/om-ai-lab/trace-bench) |
 | 2026 | arXiv | MM-Lifelong | [Towards Multimodal Lifelong Understanding: A Dataset and Agentic Baseline](https://arxiv.org/abs/2603.05484) | [Code](https://github.com/cg1177/Recursive-Multimodal-Agent) |
 | 2026 | NeurIPS 2026 | — | [From Finding to Linking: Benchmarking and Advancing Cross-Long-Video Reasoning for Multimodal LLMs](https://openreview.net/forum?id=u03DysVjOF) | - |
+| 2026 | arXiv | StreamDR | [StreamDR: Benchmarking Deep Research on Streaming Video](https://arxiv.org/abs/2611.41405) | [Code](https://github.com/DuowenC/StreamDR) |
 
 #### 5.2.5 Domain-Specific Knowledge
 
@@ -867,6 +892,7 @@ Categorized into six capability dimensions.
 | 2026 | ECCV 2026 | EgoPolice | [EgoPolice: A Benchmark for Egocentric Video Understanding in High-Stakes Police Body-Worn Camera Footage](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/1569.pdf) | [Code](https://github.com/princetonvisualai/EgoPolice) |
 | 2026 | ECCV 2026 | LongEgoRefer | [LongEgoRefer: A Benchmark for Long-Form Egocentric Video Referring Expression Comprehension](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/10319.pdf) | [Code](https://github.com/shunya-kato/LongEgoRefer) |
 | 2026 | ECCV 2026 | Script2Shot | [From Script to Shot: A Benchmark for Grounding Screenplays in Movies](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/8805.pdf) | [Code](https://github.com/jungucho92/script2shot) |
+| 2026 | arXiv | GROW | [GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning](https://arxiv.org/abs/2612.00853) | [Project](https://dahlian00.github.io/GROWPage/) |
 
 #### 5.2.6 Omnimodal Collaboration
 
@@ -893,6 +919,7 @@ Categorized into six capability dimensions.
 | 2026 | NeurIPS 2026 | LongShOTBench | [A Benchmark for Omni-Modal Reasoning in Long Videos](https://openreview.net/forum?id=oCkr3KnHhU) | [Code](https://github.com/mbzuai-oryx/LongShOT) |
 | 2026 | NeurIPS 2026 | ANCHOR | [ANCHOR: Audio-Visually Grounded Chain-of-Thought Reasoning Benchmark](https://arxiv.org/abs/2610.22964) | - |
 | 2026 | NeurIPS 2026 | FLARE | [FLARE: Full-Modality Long-Video Audiovisual Retrieval Benchmark with User-Simulated Queries](https://arxiv.org/abs/2605.10228) | [Project](https://flarebench.github.io/) |
+| 2026 | arXiv | EgoSOS | [EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants](https://arxiv.org/abs/2612.01461) | [Project](https://cyongong.github.io/egosos/) |
 
 ---
 
