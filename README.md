@@ -605,6 +605,7 @@ Domain-specific scenarios that stress different combinations of perception, memo
 | 2026 | arXiv | SurgTEMP | [SurgTEMP: Temporal-Aware Surgical Video Question Answering with Text-guided Visual Memory for Laparoscopic Cholecystectomy](https://arxiv.org/abs/2603.29962) | [Project](https://camma-public.github.io/SurgTEMP/) |
 | 2026 | arXiv | SurgAtlas | [SurgAtlas: A Large-Scale Surgical Video-Language Dataset with 2,391 Hours of Open and Minimally Invasive Surgery](https://arxiv.org/abs/2606.25905) | [Project](https://huggingface.co/datasets/filbel/SurgAtlas) |
 | 2026 | arXiv | SurgicalMamba | [SurgicalMamba: Dual-Path SSD with State Regramming for Online Surgical Phase Recognition](https://arxiv.org/abs/2605.14889) | [Code](https://github.com/sukjuoh/Surgical-Mamba) |
+| 2026 | arXiv | MedClaw | [MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](https://arxiv.org/abs/2608.14015) | [Project](https://fyycs.github.io/medclaw/) |
 
 ### 4.5 Movie and Narrative Videos
 
