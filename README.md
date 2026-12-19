@@ -348,6 +348,7 @@ Deterministic pipelines where memory construction and retrieval are sequential, 
 | 2026 | ECCV 2026 | Tempo | [Small Vision-Language Models are Smart Compressors for Long Video Understanding](https://arxiv.org/abs/2604.08120) | [Code](https://github.com/FeiElysia/Tempo) |
 | 2026 | arXiv | Q-GeoMem | [Q-GeoMem: Question-Guided Geometric Memory for Video Spatial Reasoning](https://arxiv.org/abs/2605.27318) | [Code](https://github.com/Q-GeoMem/Q-GeoMem) |
 | 2026 | ECCV 2026 | CTEPM | [CTEPM: Continuous-Time Event Process Memory for Long-Video Language Models](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/13548.pdf) | - |
+| 2026 | EMNLP 2026 | MemoryCard | [MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering](https://aclanthology.org/2026.emnlp-main.553/) | [Code](https://github.com/NEUIR/MemoryCard) / [Project](https://neuir.github.io/MemoryCard/) |
 
 ### 2.3 Streaming Memory
 
