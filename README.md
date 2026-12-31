@@ -529,6 +529,7 @@ Models that natively emit grounded reasoning traces (timestamps, boxes, captions
 | 2026 | arXiv | — | [Beyond Visual CoT: Internalized Visual Thinking for Proactive Video Reasoning](https://arxiv.org/abs/2608.15869) | [Project](https://zgzxy001.github.io/blog/internalized-visual-thinking.html) |
 | 2026 | arXiv | 4DThinker | [4DThinker: Thinking with 4D Imagery for Dynamic Spatial Understanding](https://arxiv.org/abs/2605.05997) | [Code](https://github.com/zhangquanchen/4DThinker) |
 | 2026 | ECCV 2026 | VoxAnchor | [VoxAnchor: Explicit Voxel-Semantic Grounding for Spatial Understanding in Videos](https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/7697.pdf) | [Code](https://github.com/Embrace-Arch/VoxAnchor) |
+| 2026 | arXiv | Ψ-0.6 | [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | [Code](https://github.com/neuroailab/psi-0.6) |
 
 ---
 
